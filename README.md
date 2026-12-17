@@ -11,7 +11,7 @@ codex plugin marketplace add Alignbase/alignbase-marketplace &&
 codex plugin add alignbase@alignbase
 ```
 
-The ChatGPT/Codex repository plugin uses the official Alignbase app connection. Enable the plugin, connect the app when prompted, and sign in to Alignbase. In Codex, review and trust the lifecycle hooks, then begin a new session. Version 1.4.1 removes the bundled direct-MCP connection; remove any separately configured Alignbase MCP connection after verifying the app works to avoid duplicate tools and capture.
+The ChatGPT/Codex repository plugin connects directly to Alignbase MCP. Enable the plugin, connect the bundled MCP server, and sign in when prompted. Codex can use the tools routed to the signed-in agent, including approved Connector tools. Review and trust the lifecycle hooks and begin a new session. If you previously used the official Alignbase app in Codex, disable it after verifying the new connection to avoid duplicate tools.
 
 ## Claude
 

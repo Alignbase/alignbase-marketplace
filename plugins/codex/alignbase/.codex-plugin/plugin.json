@@ -1,6 +1,6 @@
 {
   "name": "alignbase",
-  "version": "1.4.4",
+  "version": "1.4.5",
   "description": "Load approved Alignbase context and record agent activity with native hooks.",
   "author": {
     "name": "Alignbase",
@@ -19,7 +19,7 @@
   "interface": {
     "displayName": "Alignbase",
     "shortDescription": "Your team's approved context.",
-    "longDescription": "Connect ChatGPT and Codex to the context and Skills assigned to the current agent through the official Alignbase app. In Codex, user-approved lifecycle hooks load context and record Activity through the same authenticated app connection.",
+    "longDescription": "Connect directly to Alignbase for assigned context, Skills, and approved Connector tools. In Codex, user-approved lifecycle hooks load context and record Activity through the same authenticated MCP connection.",
     "developerName": "Alignbase",
     "category": "Productivity",
     "capabilities": [
@@ -27,7 +27,8 @@
       "Manage context",
       "Session startup",
       "Activity reporting",
-      "Subagent lineage"
+      "Subagent lineage",
+      "Approved Connector tools"
     ],
     "websiteURL": "https://alignbase.com",
     "privacyPolicyURL": "https://alignbase.com/privacy/",
@@ -40,5 +41,5 @@
     "composerIcon": "./assets/alignbase-logo.png",
     "logo": "./assets/alignbase-logo.png"
   },
-  "apps": "./.app.json"
+  "mcpServers": "./.mcp.json"
 }
